@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Día Miss Jaz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka:wght@300..700&family=Poppins:wght@800&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <div class="scene">
+
+    <!-- SVG BOUQUET -->
+    <div class="bouquet-svg" id="bouquetSvg">
+      <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+        <defs>
+          <radialGradient id="centerGrad" cx="40%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#FCE38A"/>
+            <stop offset="60%" stop-color="#F5C85C"/>
+            <stop offset="100%" stop-color="#E8A030"/>
+          </radialGradient>
+          <radialGradient id="centerSm" cx="40%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#FCE38A"/>
+            <stop offset="100%" stop-color="#F5C85C"/>
+          </radialGradient>
+          <linearGradient id="pinkGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FCC1D3"/>
+            <stop offset="40%" stop-color="#E88AA4"/>
+            <stop offset="100%" stop-color="#D96A86"/>
+          </linearGradient>
+          <linearGradient id="coralGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F497B5"/>
+            <stop offset="100%" stop-color="#E56E87"/>
+          </linearGradient>
+          <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#C285D8"/>
+            <stop offset="100%" stop-color="#A96BB3"/>
+          </linearGradient>
+          <linearGradient id="purpleGrad2" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#D4A0E8"/>
+            <stop offset="100%" stop-color="#B580CC"/>
+          </linearGradient>
+          <linearGradient id="leafLongGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6BBF6E"/>
+            <stop offset="100%" stop-color="#4F8B57"/>
+          </linearGradient>
+          <linearGradient id="leafDarkGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5DA063"/>
+            <stop offset="100%" stop-color="#3D6B43"/>
+          </linearGradient>
+          <linearGradient id="leafLightGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#B5D99E"/>
+            <stop offset="100%" stop-color="#8FBF7A"/>
+          </linearGradient>
+          <path id="petal8" d="M0,0 C-32,-18 -55,-60 0,-95 C55,-60 32,-18 0,0" />
+          <path id="petal5" d="M0,0 C-20,-12 -35,-40 0,-60 C35,-40 20,-12 0,0" />
+          <path id="petal5-sm" d="M0,0 C-16,-10 -28,-32 0,-50 C28,-32 16,-10 0,0" />
+          <path id="petalPurple" d="M0,0 C-8,-18 -14,-45 0,-65 C14,-45 8,-18 0,0" />
+          <path id="petalPurple2" d="M0,0 C-6,-14 -10,-35 0,-50 C10,-35 6,-14 0,0" />
+          <path id="leafLong" d="M0,0 C-7,-18 -9,-60 0,-100 C9,-60 7,-18 0,0" />
+          <path id="leafSmall" d="M0,0 C-10,-8 -12,-25 0,-35 C12,-25 10,-8 0,0" />
+          <path id="leafWide" d="M0,0 C-16,-12 -20,-45 0,-70 C20,-45 16,-12 0,0" />
+          <path id="highlight8" d="M0,-18 C-8,-25 -12,-40 0,-55 C12,-40 8,-25 0,-18" />
+          <path id="highlight5" d="M0,-12 C-6,-18 -9,-28 0,-38 C28,-28 6,-18 0,-12" />
+          <g id="bud">
+            <path d="M0,0 C-6,-4 -8,-16 0,-22 C8,-16 6,-4 0,0" fill="#F7C8A0"/>
+            <path d="M-3,-2 C-6,-6 -2,-10 0,-8 C2,-10 6,-6 3,-2 Z" fill="#76A96C"/>
+          </g>
+        </defs>
+        <rect width="800" height="800" fill="transparent"/>
+        <g opacity="0.8">
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(-160) scale(1.3)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(160) scale(1.2)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(-130) scale(1.1)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(130) scale(1.15)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(180) scale(1.0)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(-90) scale(1.0)"/>
+          <use href="#leafWide" fill="url(#leafLightGrad)" transform="translate(400,380) rotate(90) scale(1.0)"/>
+        </g>
+        <g>
+          <g transform="translate(370, 340)">
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(0) scale(0.9)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(45) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(90) scale(0.9)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(135) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(180) scale(0.9)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(225) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(270) scale(0.9)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(315) scale(0.85)"/>
+            <circle cx="0" cy="0" r="8" fill="#D4A0E8" opacity="0.7"/>
+          </g>
+          <g transform="translate(430, 340)">
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(22) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(67) scale(0.8)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(112) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(157) scale(0.8)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(202) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(247) scale(0.8)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad2)" transform="rotate(292) scale(0.85)"/>
+            <use href="#petalPurple" fill="url(#purpleGrad)" transform="rotate(337) scale(0.8)"/>
+            <circle cx="0" cy="0" r="7" fill="#C285D8" opacity="0.7"/>
+          </g>
+          <use href="#petalPurple2" fill="url(#purpleGrad)" transform="translate(355,365) rotate(-20) scale(0.8)"/>
+          <use href="#petalPurple2" fill="url(#purpleGrad2)" transform="translate(445,365) rotate(200) scale(0.8)"/>
+          <use href="#petalPurple2" fill="url(#purpleGrad)" transform="translate(365,395) rotate(-50) scale(0.7)"/>
+          <use href="#petalPurple2" fill="url(#purpleGrad2)" transform="translate(435,395) rotate(230) scale(0.7)"/>
+        </g>
+        <g stroke="#5A8F52" stroke-width="3" fill="none" stroke-linecap="round">
+          <path d="M400,420 Q400,500 400,560"/>
+          <path d="M350,370 Q380,500 385,560"/>
+          <path d="M450,370 Q420,500 415,560"/>
+          <path d="M310,430 Q360,510 375,560"/>
+          <path d="M490,430 Q440,510 425,560"/>
+          <path d="M350,370 Q330,340 310,290" stroke-width="2"/>
+          <path d="M450,370 Q470,340 490,290" stroke-width="2"/>
+          <path d="M310,430 Q290,470 280,510" stroke-width="2"/>
+          <path d="M490,430 Q510,470 520,510" stroke-width="2"/>
+          <path d="M415,560 Q480,540 540,510" stroke="#7A5230" stroke-width="2.5"/>
+          <path d="M530,515 Q550,500 560,490" stroke="#7A5230" stroke-width="1.5"/>
+          <path d="M535,510 Q555,520 570,530" stroke="#7A5230" stroke-width="1.5"/>
+          <path d="M540,512 Q560,500 570,495" stroke="#7A5230" stroke-width="1.5"/>
+        </g>
+        <g>
+          <g transform="translate(370, 450) rotate(-35)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+            <path d="M0,-15 Q-4,-50 0,-95" stroke="#3D7A42" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M-2,-30 Q-6,-35 -5,-40" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M-2,-50 Q-6,-55 -5,-60" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M-1,-70 Q-4,-75 -3,-80" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+          </g>
+          <g transform="translate(340, 420) rotate(-60)">
+            <g transform="scale(0.85)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+            </g>
+            <path d="M0,-15 Q-4,-50 0,-90" stroke="#3D7A42" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M-2,-30 Q-5,-35 -4,-40" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M-2,-50 Q-5,-55 -4,-60" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+          </g>
+          <g transform="translate(430, 450) rotate(35)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+            <path d="M0,-15 Q4,-50 0,-95" stroke="#3D7A42" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M2,-30 Q6,-35 5,-40" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M2,-50 Q6,-55 5,-60" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M1,-70 Q4,-75 3,-80" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+          </g>
+          <g transform="translate(460, 420) rotate(60)">
+            <g transform="scale(0.85)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+            </g>
+            <path d="M0,-15 Q4,-50 0,-90" stroke="#3D7A42" stroke-width="0.8" fill="none" opacity="0.5"/>
+            <path d="M2,-30 Q5,-35 4,-40" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+            <path d="M2,-50 Q5,-55 4,-60" stroke="#3D7A42" stroke-width="0.5" fill="none" opacity="0.4"/>
+          </g>
+          <g transform="translate(355, 310) rotate(-20) scale(0.75)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+          </g>
+          <g transform="translate(445, 310) rotate(20) scale(0.75)">
+            <use href="#leafLong" fill="url(#leafLongGrad)"/>
+          </g>
+        </g>
+        <g>
+          <g transform="translate(320, 440) rotate(-15)">
+            <use href="#leafSmall" fill="url(#leafDarkGrad)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(-8, 5) rotate(-25) scale(0.8)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(10, -3) rotate(15) scale(0.7)"/>
+          </g>
+          <g transform="translate(480, 440) rotate(15)">
+            <use href="#leafSmall" fill="url(#leafDarkGrad)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(8, 5) rotate(25) scale(0.8)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(-10, -3) rotate(-15) scale(0.7)"/>
+          </g>
+          <g transform="translate(400, 530) rotate(0)">
+            <use href="#leafSmall" fill="url(#leafDarkGrad)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(-10, 5) rotate(-20) scale(0.8)"/>
+            <use href="#leafSmall" fill="url(#leafDarkGrad)" transform="translate(10, 5) rotate(20) scale(0.8)"/>
+          </g>
+        </g>
+        <g>
+          <g transform="translate(280, 510)">
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(0)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(72)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(144)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(216)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(288)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(0)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(72)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(144)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(216)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(288)"/>
+            <circle cx="0" cy="0" r="12" fill="url(#centerSm)"/>
+          </g>
+          <g transform="translate(520, 510)">
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(36)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(108)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(180)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(252)"/>
+            <use href="#petal5" fill="url(#coralGrad)" transform="rotate(324)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(36)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(108)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(180)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(252)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.3)" transform="rotate(324)"/>
+            <circle cx="0" cy="0" r="12" fill="url(#centerSm)"/>
+          </g>
+        </g>
+        <g>
+          <g transform="translate(310, 290)">
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(0)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(72)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(144)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(216)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(288)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(0) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(72) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(144) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(216) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(288) scale(0.8)"/>
+            <circle cx="0" cy="0" r="10" fill="url(#centerSm)"/>
+          </g>
+          <g transform="translate(490, 290)">
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(36)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(108)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(180)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(252)"/>
+            <use href="#petal5-sm" fill="#F7C8A0" transform="rotate(324)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(36) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(108) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(180) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(252) scale(0.8)"/>
+            <use href="#highlight5" fill="rgba(255,255,255,0.35)" transform="rotate(324) scale(0.8)"/>
+            <circle cx="0" cy="0" r="10" fill="url(#centerSm)"/>
+          </g>
+        </g>
+        <g transform="translate(400, 380)">
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(0)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(45)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(90)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(135)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(180)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(225)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(270)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(315)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(0)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(45)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(90)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(135)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(180)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(225)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(270)"/>
+          <use href="#highlight8" fill="rgba(255,255,255,0.3)" transform="rotate(315)"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(22.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(67.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(112.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(157.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(202.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(247.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(292.5) scale(0.65)" opacity="0.5"/>
+          <use href="#petal8" fill="url(#pinkGrad)" transform="rotate(337.5) scale(0.65)" opacity="0.5"/>
+          <circle cx="0" cy="0" r="22" fill="url(#centerGrad)"/>
+          <ellipse cx="-5" cy="-5" rx="7" ry="5" fill="rgba(255,255,255,0.4)" transform="rotate(-20)"/>
+          <circle cx="0" cy="0" r="3" fill="#C2851A" opacity="0.3"/>
+        </g>
+        <g>
+          <use href="#bud" transform="translate(370, 220) rotate(-15) scale(1.2)"/>
+          <use href="#bud" transform="translate(435, 225) rotate(10) scale(1.1)"/>
+          <use href="#bud" transform="translate(250, 360) rotate(-40) scale(0.9)"/>
+          <use href="#bud" transform="translate(260, 390) rotate(-25) scale(1.0)"/>
+          <use href="#bud" transform="translate(550, 360) rotate(40) scale(0.9)"/>
+          <use href="#bud" transform="translate(540, 390) rotate(25) scale(1.0)"/>
+          <use href="#bud" transform="translate(350, 560) rotate(-10) scale(1.0)"/>
+          <use href="#bud" transform="translate(450, 560) rotate(10) scale(1.0)"/>
+        </g>
+        <g>
+          <circle cx="555" cy="495" r="6" fill="#E56E87"/>
+          <circle cx="548" cy="502" r="5" fill="#E88AA4"/>
+          <circle cx="562" cy="503" r="5" fill="#E56E87"/>
+          <circle cx="553" cy="510" r="4" fill="#F497B5"/>
+          <circle cx="560" cy="493" r="4" fill="#E88AA4"/>
+          <circle cx="575" cy="530" r="5" fill="#E56E87"/>
+          <circle cx="568" cy="525" r="4" fill="#E88AA4"/>
+          <circle cx="575" cy="520" r="4" fill="#F497B5"/>
+          <circle cx="582" cy="528" r="4" fill="#E56E87"/>
+          <circle cx="568" cy="488" r="3.5" fill="#E56E87"/>
+          <circle cx="574" cy="492" r="3" fill="#F497B5"/>
+          <circle cx="545" cy="518" r="3" fill="#E88AA4"/>
+          <circle cx="580" cy="518" r="3" fill="#E56E87"/>
+          <circle cx="550" cy="495" r="3" fill="#F497B5"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- ========== SVG TYPOGRAPHY TITLE ========== -->
+    <div class="title-svg-wrapper">
+      <svg class="title-svg" viewBox="0 0 1000 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+        <defs>
+          <filter id="glowPink" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+            <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 0.5 0 0 0  0 0.3 0 0 0  0 0 0 0.4 0"/>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="glowPurple" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+            <feColorMatrix in="blur" type="matrix" values="0.5 0 0 0 0  0 0.2 0 0 0  0 0.6 0 0 0  0 0 0 0.4 0"/>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="glowCoral" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+            <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 0.4 0 0 0  0 0.2 0 0 0  0 0 0 0.4 0"/>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="glowGold" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+            <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0.8 0 0 0 0  0.3 0 0 0 0  0 0 0 0.4 0"/>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="dropShadow3d" x="-10%" y="-10%" width="130%" height="140%">
+            <feDropShadow dx="3" dy="4" stdDeviation="2" flood-color="#8B2F5B" flood-opacity="0.5"/>
+          </filter>
+          <linearGradient id="gradFeliz" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFD6E5"/>
+            <stop offset="25%" stop-color="#FF9EC4"/>
+            <stop offset="60%" stop-color="#E86A9B"/>
+            <stop offset="100%" stop-color="#C4407C"/>
+          </linearGradient>
+          <linearGradient id="gradDia" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#E8C8F0"/>
+            <stop offset="30%" stop-color="#C285D8"/>
+            <stop offset="70%" stop-color="#A96BB3"/>
+            <stop offset="100%" stop-color="#7B3D8A"/>
+          </linearGradient>
+          <linearGradient id="gradMiss" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFC8B8"/>
+            <stop offset="40%" stop-color="#FF8A7A"/>
+            <stop offset="100%" stop-color="#D95A4A"/>
+          </linearGradient>
+          <linearGradient id="gradJaz" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFF0A0"/>
+            <stop offset="30%" stop-color="#FFD86A"/>
+            <stop offset="70%" stop-color="#F5B830"/>
+            <stop offset="100%" stop-color="#D69020"/>
+          </linearGradient>
+          <linearGradient id="glossWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(255,255,255,0.8)"/>
+            <stop offset="25%" stop-color="rgba(255,255,255,0.3)"/>
+            <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+          </linearGradient>
+          <linearGradient id="innerShadowPink" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(140,30,70,0.35)"/>
+            <stop offset="100%" stop-color="rgba(140,30,70,0)"/>
+          </linearGradient>
+          <linearGradient id="innerShadowPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(80,20,100,0.35)"/>
+            <stop offset="100%" stop-color="rgba(80,20,100,0)"/>
+          </linearGradient>
+          <linearGradient id="innerShadowCoral" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(160,40,30,0.35)"/>
+            <stop offset="100%" stop-color="rgba(160,40,30,0)"/>
+          </linearGradient>
+          <linearGradient id="innerShadowGold" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(140,80,0,0.35)"/>
+            <stop offset="100%" stop-color="rgba(140,80,0,0)"/>
+          </linearGradient>
+
+          <!-- Decorative shapes -->
+          <path id="star5" d="M0,-15 L3.5,-5 L14,-5 L5.5,2 L8,13 L0,7 L-8,13 L-5.5,2 L-14,-5 L-3.5,-5 Z"/>
+          <path id="sparkle4" d="M0,-12 L2,-3 L12,0 L2,3 L0,12 L-2,3 L-12,0 L-2,-3 Z"/>
+          <path id="heartSm" d="M0,4 C-1,2 -4,0 -4,-2 C-4,-4 -2,-5 0,-3 C2,-5 4,-4 4,-2 C4,0 1,2 0,4 Z"/>
+          <path id="diamond" d="M0,-8 L6,0 L0,8 L-6,0 Z"/>
+          <path id="petalDecor" d="M0,-8 C-4,-4 -5,0 0,6 C5,0 4,-4 0,-8 Z"/>
+        </defs>
+
+        <!-- Background glow spots -->
+        <ellipse cx="260" cy="125" rx="140" ry="50" fill="rgba(232,106,155,0.07)" filter="url(#glowPink)"/>
+        <ellipse cx="500" cy="125" rx="120" ry="40" fill="rgba(162,107,179,0.07)" filter="url(#glowPurple)"/>
+        <ellipse cx="740" cy="125" rx="100" ry="40" fill="rgba(255,138,122,0.07)" filter="url(#glowCoral)"/>
+
+        <!-- ===== DECORATIONS AROUND TEXT ===== -->
+        <g class="decorations" opacity="0.9">
+
+          <!-- Top stars -->
+          <use href="#star5" fill="#FFD6E5" transform="translate(120, 40) scale(1.2)">
+            <animateTransform attributeName="transform" type="rotate" from="0 120 40" to="360 120 40" dur="8s" repeatCount="indefinite" additive="sum"/>
+          </use>
+          <use href="#star5" fill="#FFD86A" transform="translate(850, 55) scale(1)">
+            <animateTransform attributeName="transform" type="rotate" from="0 850 55" to="-360 850 55" dur="10s" repeatCount="indefinite" additive="sum"/>
+          </use>
+          <use href="#star5" fill="#C285D8" transform="translate(180, 80) scale(0.7)"/>
+          <use href="#star5" fill="#FF9EC4" transform="translate(800, 90) scale(0.8)"/>
+
+          <!-- Sparkles -->
+          <use href="#sparkle4" fill="#FFD86A" transform="translate(70, 150) scale(1.3)"/>
+          <use href="#sparkle4" fill="#FFB6D3" transform="translate(920, 130) scale(1.2)"/>
+          <use href="#sparkle4" fill="white" transform="translate(350, 50) scale(0.8)"/>
+          <use href="#sparkle4" fill="white" transform="translate(650, 45) scale(0.9)"/>
+          <use href="#sparkle4" fill="#C285D8" transform="translate(95, 190) scale(0.7)"/>
+          <use href="#sparkle4" fill="#FFD86A" transform="translate(900, 180) scale(0.8)"/>
+
+          <!-- Hearts -->
+          <use href="#heartSm" fill="#E86A9B" transform="translate(300, 30) scale(1.5)"/>
+          <use href="#heartSm" fill="#E86A9B" transform="translate(700, 28) scale(1.3)"/>
+          <use href="#heartSm" fill="#FF8A7A" transform="translate(160, 220) scale(1.2)"/>
+          <use href="#heartSm" fill="#C285D8" transform="translate(840, 215) scale(1.1)"/>
+          <use href="#heartSm" fill="#FFD86A" transform="translate(440, 20) scale(1.0)"/>
+          <use href="#heartSm" fill="#FF9EC4" transform="translate(570, 25) scale(0.9)"/>
+
+          <!-- Diamonds -->
+          <use href="#diamond" fill="#FFB6D3" transform="translate(240, 55) rotate(15) scale(1.2)"/>
+          <use href="#diamond" fill="#C285D8" transform="translate(760, 50) rotate(-10) scale(1.1)"/>
+          <use href="#diamond" fill="#FFD86A" transform="translate(55, 110) rotate(25) scale(1.0)"/>
+          <use href="#diamond" fill="#FF9EC4" transform="translate(940, 100) rotate(-20) scale(1.0)"/>
+
+          <!-- Petals -->
+          <use href="#petalDecor" fill="#FFB6D3" transform="translate(100, 100) rotate(-20) scale(1.5)"/>
+          <use href="#petalDecor" fill="#C285D8" transform="translate(900, 75) rotate(160) scale(1.3)"/>
+          <use href="#petalDecor" fill="#FF9EC4" transform="translate(50, 170) rotate(40) scale(1.2)"/>
+          <use href="#petalDecor" fill="#F7C8A0" transform="translate(950, 160) rotate(-140) scale(1.1)"/>
+          <use href="#petalDecor" fill="#E86A9B" transform="translate(200, 200) rotate(10) scale(1.0)"/>
+          <use href="#petalDecor" fill="#FFD86A" transform="translate(800, 200) rotate(-30) scale(1.0)"/>
+
+          <!-- Floating dots -->
+          <circle cx="420" cy="35" r="3" fill="#FF9EC4" opacity="0.6"/>
+          <circle cx="580" cy="38" r="2.5" fill="#C285D8" opacity="0.6"/>
+          <circle cx="150" cy="230" r="3" fill="#FFD86A" opacity="0.5"/>
+          <circle cx="850" cy="230" r="2.5" fill="#FF8A7A" opacity="0.5"/>
+          <circle cx="310" cy="220" r="2" fill="#C285D8" opacity="0.4"/>
+          <circle cx="690" cy="225" r="2" fill="#FFB6D3" opacity="0.4"/>
+
+        </g>
+
+        <!-- ===== LINE 1: "FELIZ DIA" ===== -->
+        <g class="text-line-1">
+
+          <!-- === FELIZ === -->
+          <!-- 3D Extrusion layers (bottom to top) -->
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="#6B1A3E" transform="translate(5,6)">FELIZ</text>
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="#8B2F5B" transform="translate(4,5)">FELIZ</text>
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="#A63D6E" transform="translate(3,4)">FELIZ</text>
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="#C44A7C" transform="translate(2,3)">FELIZ</text>
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="#E85A9A" transform="translate(1,1.5)">FELIZ</text>
+          <!-- Outer glow -->
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="rgba(232,106,155,0.3)" filter="url(#glowPink)">FELIZ</text>
+          <!-- Outline -->
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="none" stroke="#8B2F5B" stroke-width="3" stroke-linejoin="round">FELIZ</text>
+          <!-- Gradient fill -->
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="url(#gradFeliz)">FELIZ</text>
+          <!-- Inner shadow (top edge) -->
+          <text x="260" y="145" text-anchor="middle" font-family="Pacifico" font-size="58" fill="url(#innerShadowPink)" style="clip-path: inset(0 0 50% 0)">FELIZ</text>
+          <!-- Glossy highlight -->
+          <text x="260" y="140" text-anchor="middle" font-family="Pacifico" font-size="58" fill="url(#glossWhite)">FELIZ</text>
+
+          <!-- === DIA === -->
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="#4A1A5A" transform="translate(5,6)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="#6B2D7A" transform="translate(4,5)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="#8B409A" transform="translate(3,4)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="#A960B8" transform="translate(2,3)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="#C07AD0" transform="translate(1,1.5)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="rgba(162,107,179,0.3)" filter="url(#glowPurple)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="none" stroke="#6B2D7A" stroke-width="3.5" stroke-linejoin="round">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="url(#gradDia)">DIA</text>
+          <text x="500" y="145" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="url(#innerShadowPurple)" style="clip-path: inset(0 0 50% 0)">DIA</text>
+          <text x="500" y="140" text-anchor="middle" font-family="Fredoka" font-size="52" font-weight="700" fill="url(#glossWhite)">DIA</text>
+
+        </g>
+
+        <!-- ===== DECORATIVE UNDERLINE ===== -->
+        <path d="M160,165 Q330,185 500,170 Q670,185 840,165" fill="none" stroke="url(#gradFeliz)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+        <path d="M180,172 Q340,192 500,177 Q660,192 820,172" fill="none" stroke="url(#gradDia)" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+
+        <!-- ===== LINE 2: "MISS JAZ" ===== -->
+        <g class="text-line-2">
+
+          <!-- === MISS === -->
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="#6B1A2E" transform="translate(5,6)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="#8B2F4B" transform="translate(4,5)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="#A63D5E" transform="translate(3,4)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="#D95A4A" transform="translate(2,3)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="#F06A5A" transform="translate(1,1.5)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="rgba(255,138,122,0.3)" filter="url(#glowCoral)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="none" stroke="#8B2F4B" stroke-width="3" stroke-linejoin="round">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="url(#gradMiss)">MISS</text>
+          <text x="370" y="250" text-anchor="middle" font-family="Pacifico" font-size="64" fill="url(#innerShadowCoral)" style="clip-path: inset(0 0 50% 0)">MISS</text>
+          <text x="370" y="245" text-anchor="middle" font-family="Pacifico" font-size="64" fill="url(#glossWhite)">MISS</text>
+
+          <!-- === JAZ === -->
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="#6B4000" transform="translate(5,7)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="#8B6010" transform="translate(4,5)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="#A67820" transform="translate(3,4)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="#D69020" transform="translate(2,3)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="#F5B830" transform="translate(1,1.5)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="rgba(255,216,106,0.3)" filter="url(#glowGold)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="none" stroke="#8B6010" stroke-width="3.5" stroke-linejoin="round">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="url(#gradJaz)">JAZ</text>
+          <text x="660" y="250" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="url(#innerShadowGold)" style="clip-path: inset(0 0 50% 0)">JAZ</text>
+          <text x="660" y="243" text-anchor="middle" font-family="Great Vibes" font-size="76" fill="url(#glossWhite)">JAZ</text>
+
+        </g>
+
+        <!-- ===== DECORATIVE HEARTS NEAR TEXT ===== -->
+        <use href="#heartSm" fill="#FF9EC4" transform="translate(490, 270) scale(1.4)"/>
+        <use href="#heartSm" fill="#FFD86A" transform="translate(510, 275) scale(1.0)"/>
+        <use href="#heartSm" fill="#C285D8" transform="translate(230, 270) scale(1.2)"/>
+        <use href="#heartSm" fill="#FF8A7A" transform="translate(750, 265) scale(1.3)"/>
+
+        <!-- Bottom sparkles -->
+        <use href="#sparkle4" fill="#FFD86A" transform="translate(500, 305) scale(1.0)"/>
+        <use href="#sparkle4" fill="#FFB6D3" transform="translate(300, 310) scale(0.7)"/>
+        <use href="#sparkle4" fill="#C285D8" transform="translate(700, 315) scale(0.8)"/>
+
+      </svg>
+    </div>
+
+    <div class="message">
+      <p>Querida Miss,</p>
+      <p>Lo poco que te conozco ha bastado para descubrir<br>
+      que hay personas cuya presencia deja una huella silenciosa.<br>
+      Hay voces que enseñan, y otras que también inspiran;<br>
+      la tuya parece hacer ambas cosas.</p>
+      <p>Que la vida te devuelva, en calma y en alegría,<br>
+      todo lo bueno que siembras en quienes tienen<br>
+      la fortuna de cruzarse en tu camino.<br>
+      Que nunca te falten los sueños, la luz<br>
+      ni esa forma tan tuya de hacer más amable el mundo.</p>
+      <p class="closing">Feliz día. <span class="heart">&#10084;</span></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
